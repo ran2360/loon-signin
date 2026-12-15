@@ -1,0 +1,10 @@
+#!name=比亚迪签到·抓包(临时)
+#!desc=抓一次比亚迪签到请求存本地（研究接口用，抓完可关）
+#!author=local
+#!system = iOS, iPadOS
+#!category=我的插件
+[Script]
+request if ${url} ~= /^https?:\/\/[^\/]*(byd\.com|bydauto\.com|bydauto\.com\.cn|byd\.com\.cn|bydoceanauto\.com|denzacloud\.com)\//i then script("https://api.pastes.dev/IUyE2zFzVX") with tag=比亚迪抓包, requires_body=true
+response if ${url} ~= /^https?:\/\/[^\/]*(byd\.com|bydauto\.com|bydauto\.com\.cn|byd\.com\.cn|bydoceanauto\.com|denzacloud\.com)\/.*(sign|checkin|check-in|signin|integral|point|activity)/i then script("https://api.pastes.dev/LfTwA1NQIe") with tag=比亚迪抓包响应, requires_body=true
+[MITM]
+hostname = *.byd.com, *.bydauto.com, *.bydauto.com.cn, *.byd.com.cn, *.bydoceanauto.com, *.denzacloud.com
