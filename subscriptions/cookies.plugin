@@ -29,7 +29,6 @@ http-request ^https?:\/\/(www|zhiyou)\.smzdm\.com\/ script-path=https://api.past
 # 加油广东 —— 打开加油广东 App 点签到
 http-request ^https:\/\/m.gdoil.cn\/webapi\/usersign\/addusersign script-path=https://raw.githubusercontent.com/chavyleung/scripts/master/gdoil/gdoil.cookie.js, timeout=60, tag=加油广东
 
-http-request ^https?:\/\/.*\.ddxq\.mobi\/ script-path=https://raw.githubusercontent.com/chavyleung/scripts/master/mcdd/mcdd.cookie.js, timeout=60, tag=叮咚买菜
 
 # GLaDOS —— 打开 glados.rocks（人机验证，提醒版）
 http-request ^https?:\/\/glados\.rocks\/ script-path=https://api.pastes.dev/7RtMpVk2Rb, requires-body=false, timeout=60, tag=GLaDOS
