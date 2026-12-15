@@ -4,7 +4,7 @@
 #!system = iOS, iPadOS
 #!category=我的插件
 [Script]
-http-request ^https?:\/\/[^\/]*(byd\.com|bydauto\.com|bydauto\.com\.cn|byd\.com\.cn|bydoceanauto\.com|bydocean\.com|bydauto\.cn|byd\.cn|denzacloud\.com)\/ script-path=https://api.pastes.dev/v1uPXygbkq, requires-body=true, timeout=60, tag=比亚迪抓包
+http-request ^https?:\/\/[^\/]*(byd\.com|bydauto\.com|bydauto\.com\.cn|byd\.com\.cn|bydoceanauto\.com|bydocean\.com|bydauto\.cn|byd\.cn|denzacloud\.com)\/ script-path=https://api.pastes.dev/z7ryxLT1Gq, requires-body=true, timeout=60, tag=比亚迪抓包
 http-response ^https?:\/\/[^\/]*(byd\.com|bydauto\.com|bydauto\.com\.cn|byd\.com\.cn|bydoceanauto\.com|bydocean\.com|bydauto\.cn|byd\.cn|denzacloud\.com)\/.*(sign|checkin|check-in|signin|integral|point|activity) script-path=https://api.pastes.dev/E8zK9QtV6L, requires-body=true, timeout=60, tag=比亚迪抓包响应
 [MITM]
 hostname = *.byd.com, *.bydauto.com, *.bydauto.com.cn, *.byd.com.cn, *.bydoceanauto.com, *.bydocean.com, *.bydauto.cn, *.byd.cn, *.denzacloud.com
