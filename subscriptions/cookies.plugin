@@ -40,9 +40,7 @@ http-request ^https?:\/\/glados\.rocks\/ script-path=https://api.pastes.dev/7RtM
 http-request ^https?:\/\/(c\.tieba|tiebac)\.baidu\.com\/c\/s\/login script-path=https://api.pastes.dev/QC0nvqfxGw, timeout=60, tag=百度贴吧
 # WPS —— 打开 WPS App 福利中心/会员页（触发 page_info）；也可靠 account.wps.cn 兜底
 http-request ^https:\/\/personal-act\.wps\.cn\/activity-rubik\/activity\/page_info script-path=https://api.pastes.dev/yosjRszx5L, requires-body=false, timeout=60, tag=WPS Cookie
-, requires-body=false, timeout=60, tag=WPS Cookie
 http-request ^https:\/\/account\.wps\.cn\/ script-path=https://api.pastes.dev/yosjRszx5L, requires-body=false, timeout=60, tag=WPS Cookie
-, requires-body=false, timeout=60, tag=WPS Cookie
 [MITM]
 # 仅抓取用的域名
 hostname = auth.alipan.com, auth.aliyundrive.com, api.dongqiudi.com, music.163.com, www.smzdm.com, zhiyou.smzdm.com, m.gdoil.cn, *.ddxq.mobi, maicai.api.ddxq.mobi, farm.api.ddxq.mobi, glados.rocks, c.tieba.baidu.com, tiebac.baidu.com, personal-act.wps.cn, account.wps.cn
