@@ -1,0 +1,43 @@
+#!name=签到Cookie获取·精简
+#!desc=仅服务当前7个签到任务的Cookie抓取（7条）
+#!author=local
+#!homepage=
+#!icon=
+#!raw-url=https://gist.githubusercontent.com/ran2360/d0d1a8888883fd991e81dbddc0adda8c/raw
+#!category=我的插件
+#!tag = local
+#!system = iOS, iPadOS
+#!system_version = 
+#!loon_version = 
+#!date = 2026-12-05 15:20:00
+#############################################
+
+
+[Script]
+# 阿里云盘 —— 打开阿里云盘 App 触发（自动抓 refresh_token）
+http-response ^https:\/\/auth.(aliyundrive|alipan).com\/v2\/account\/token script-path=https://api.pastes.dev/q0ZjK7ht6X, requires-body=true, timeout=60, tag=阿里云盘
+
+# 懂球帝 —— 打开懂球帝签到页
+http-request ^https?:\/\/api\.dongqiudi\.com\/v3\/useract\/sign\/ script-path=https://api.pastes.dev/sIVRKAk07p, timeout=60, tag=懂球帝
+
+# 网易云音乐 —— 打开网易云 App「我的」等级页
+http-request ^https:\/\/music.163.com\/weapi\/user\/level script-path=https://api.pastes.dev/kbtRwggRwP, requires-body=true, timeout=60, tag=网易云音乐
+
+# 什么值得买 —— Safari 打开 www.smzdm.com 登录
+http-request ^https?:\/\/(www|zhiyou)\.smzdm\.com\/ script-path=https://api.pastes.dev/N4q5bUH8bz, requires-body=false, timeout=60, tag=值得买
+
+# 加油广东 —— 打开加油广东 App 点签到
+http-request ^https:\/\/m.gdoil.cn\/webapi\/usersign\/addusersign script-path=https://api.pastes.dev/mrIMQtkLQ5, timeout=60, tag=加油广东
+
+# 叮咚买菜 —— 打开叮咚买菜 App
+http-request ^https?:\/\/.*\.ddxq\.mobi\/ script-path=https://api.pastes.dev/9qJAG1TLNh, timeout=60, tag=叮咚买菜
+
+# GLaDOS —— 打开 glados.rocks（人机验证，提醒版）
+http-request ^https?:\/\/glados\.rocks\/ script-path=https://api.pastes.dev/7RtMpVk2Rb, requires-body=false, timeout=60, tag=GLaDOS
+
+
+# 百度贴吧 —— 打开百度贴吧 App 登录（抓 CookieTB）
+http-request ^https?:\/\/(c\.tieba|tiebac)\.baidu\.com\/c\/s\/login script-path=https://api.pastes.dev/QC0nvqfxGw, timeout=60, tag=百度贴吧
+[MITM]
+# 仅抓取用的域名
+hostname = auth.alipan.com, auth.aliyundrive.com, api.dongqiudi.com, music.163.com, www.smzdm.com, zhiyou.smzdm.com, m.gdoil.cn, *.ddxq.mobi, maicai.api.ddxq.mobi, farm.api.ddxq.mobi, glados.rocks, c.tieba.baidu.com, tiebac.baidu.com
