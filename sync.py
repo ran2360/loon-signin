@@ -38,10 +38,7 @@ def main():
         out.append(l)
     if changed:
         open(TASKS, "w", encoding="utf-8").write("\n".join(out) + "\n")
-    mine = {tag_of(l) for l in out if "cron " in l}
-    cand = [l.strip() for t, l in ut.items() if t not in mine and ("签到" in t or "sign" in t.lower())]
-    open(CAND, "w", encoding="utf-8").write("# upstream candidate sign-in tasks (auto; review before use)\n" + "\n".join(cand) + "\n")
-    log = "%s synced. changed=%s candidates=%d\n" % (datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), changed or "none", len(cand))
+    log = "%s synced. changed=%s\n" % (datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), changed or "none")
     open(LOG, "a", encoding="utf-8").write(log)
     print(log)
 
