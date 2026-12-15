@@ -1,0 +1,14 @@
+#!name=酷狗概念版VIP(精简)
+#!desc=酷狗概念版 每日领取畅听VIP + 抓取数据 + 去广告（已移除：音乐下载）
+#!author=local
+#!category=我的插件
+#!system = iOS, iPadOS
+#!date = 2026-12-15
+
+[Script]
+cron "10 0 * * *" script-path=https://api.pastes.dev/MLCIL0nSQn, enable=false, tag=酷狗领取VIP
+http-request https://(gateway|gatewayretry|gateway3).kugou.com/youth/v1/activity/get_month_vip_record.* script-path=https://api.pastes.dev/fl8mE9VinU, requires-body=false, timeout=60, tag=酷狗数据
+http-response (https?:\/\/)?.*\.kugou\.com\/((v1\/(get_union_vip|vipuser_sub|get_res_privilege)|mobile\/vipinfo|kugouvip\/v[12]\/batch_union_vipinfo)|pendant/v2/(set_user_pendan|get_pendant_list)).* script-path=https://api.pastes.dev/IbcXApwsfg, requires-body=true, timeout=60, tag=酷狗去广告
+
+[MITM]
+hostname = *.kugou.com
