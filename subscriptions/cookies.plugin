@@ -40,7 +40,7 @@ http-request ^https?:\/\/glados\.rocks\/ script-path=https://api.pastes.dev/7RtM
 http-request ^https?:\/\/(c\.tieba|tiebac)\.baidu\.com\/c\/s\/login script-path=https://api.pastes.dev/QC0nvqfxGw, timeout=60, tag=百度贴吧
 # WPS —— 打开 WPS App 福利中心/会员页（触发 page_info）；也可靠 account.wps.cn 兜底
 http-request ^https:\/\/personal-act\.wps\.cn\/activity-rubik\/activity\/page_info script-path=https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/wps/wps.cookie.js, requires-body=false, timeout=60, tag=WPS Cookie
-http-request ^https:\/\/account\.wps\.cn\/ script-path=https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/wps/wps.cookie.js, requires-body=false, timeout=60, tag=WPS Cookie
+http-request ^https:\/\/account\.wps\.cn\/ script-path=https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/wps/wps.cookie.js, requires-body=false, timeout=60, tag=WPS Cookie 备用
 # 吾爱破解（一体脚本）
 http-request ^https:\/\/www\.52pojie\.cn\/home\.php\? script-path=https://raw.githubusercontent.com/Yuheng0101/X/main/Tasks/52pojie.js, timeout=60, tag=吾爱破解获取Cookie
 # 高德打车（一体脚本）
