@@ -1,9 +1,9 @@
 #!name=签到Cookie获取·精简
-#!desc=仅服务当前7个签到任务的Cookie抓取（7条）
+#!desc=本地签到订阅 · Cookie 抓取（10条）
 #!author=local
 #!homepage=
 #!icon=
-#!raw-url=https://gist.githubusercontent.com/ran2360/d0d1a8888883fd991e81dbddc0adda8c/raw
+#!raw-url=https://raw.githubusercontent.com/ran2360/loon-signin/main/subscriptions/cookies.plugin
 #!category=我的插件
 #!tag = local
 #!system = iOS, iPadOS
@@ -29,7 +29,6 @@ http-request ^https?:\/\/(www|zhiyou)\.smzdm\.com\/ script-path=https://api.past
 # 加油广东 —— 打开加油广东 App 点签到
 http-request ^https:\/\/m.gdoil.cn\/webapi\/usersign\/addusersign script-path=https://raw.githubusercontent.com/chavyleung/scripts/master/gdoil/gdoil.cookie.js, timeout=60, tag=加油广东
 
-# 叮咚买菜 —— 打开叮咚买菜 App
 http-request ^https?:\/\/.*\.ddxq\.mobi\/ script-path=https://raw.githubusercontent.com/chavyleung/scripts/master/mcdd/mcdd.cookie.js, timeout=60, tag=叮咚买菜
 
 # GLaDOS —— 打开 glados.rocks（人机验证，提醒版）
@@ -47,4 +46,4 @@ http-request ^https:\/\/www\.52pojie\.cn\/home\.php\? script-path=https://raw.gi
 http-response ^https?:\/\/(m5(|-zb)|dache)\.amap\.com\/(ws\/yuece\/(act|openapi\/activity\/current)\/query|common\/(alipaymini|wxmini)\?_ENCRYPT=) script-path=https://raw.githubusercontent.com/wf021325/qx/master/task/ampDache.js, requires-body=true, timeout=60, tag=高德打车获取Cookie
 [MITM]
 # 仅抓取用的域名
-hostname = auth.alipan.com, auth.aliyundrive.com, api.dongqiudi.com, music.163.com, www.smzdm.com, zhiyou.smzdm.com, m.gdoil.cn, *.ddxq.mobi, maicai.api.ddxq.mobi, farm.api.ddxq.mobi, glados.rocks, c.tieba.baidu.com, tiebac.baidu.com, personal-act.wps.cn, account.wps.cn, www.52pojie.cn, *.amap.com
+hostname = auth.alipan.com, auth.aliyundrive.com, api.dongqiudi.com, music.163.com, www.smzdm.com, zhiyou.smzdm.com, m.gdoil.cn, glados.rocks, c.tieba.baidu.com, tiebac.baidu.com, personal-act.wps.cn, account.wps.cn, www.52pojie.cn, *.amap.com
