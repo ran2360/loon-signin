@@ -1,11 +1,16 @@
-#!name=fmz200定时任务合集
-#!desc=整合大部分定时任务Loon版
-#!author=奶思
-#!homepage=https://github.com/fmz200/wool_scripts
-#!icon=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/author/NaiSi_01.png
-#!raw-url=https://github.com/fmz200/wool_scripts/raw/main/Loon/script/tasks.scripts
-#!tg-channel=https://t.me/inaisi
-#!date=2026-06-02 16:10:00
+#!name=loon-signin 签到任务合集
+#!desc=loon-signin 每日签到任务（11 条）
+#!author=local
+#!homepage=https://github.com/ran2360/loon-signin
+#!icon=
+https://raw.githubusercontent.com/ran2360/loon-signin/main/subscriptions/icons/
+tasks.png
+#!raw-url=
+https://raw.githubusercontent.com/ran2360/loon-signin/main/
+subscriptions/tasks.scripts
+#!tag = local
+#!system = iOS, iPadOS
+#!date = 2026-12-16 00:00:00
 #############################################
 # 配置语法 脚本默认执行超时时间200s
 
