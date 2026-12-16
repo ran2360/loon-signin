@@ -1,6 +1,7 @@
 #!name=酷狗概念版VIP(精简)
 #!desc=酷狗概念版 每日领取畅听VIP + 抓取数据 + 去广告（精简3条）
 #!author=local
+#!icon=https://raw.githubusercontent.com/ran2360/loon-signin/main/subscriptions/icons/kugou.png
 #!category=我的插件
 #!system = iOS, iPadOS
 #!date = 2026-12-15
