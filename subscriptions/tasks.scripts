@@ -2,12 +2,8 @@
 #!desc=loon-signin 每日签到任务（11 条）
 #!author=local
 #!homepage=https://github.com/ran2360/loon-signin
-#!icon=
-https://raw.githubusercontent.com/ran2360/loon-signin/main/subscriptions/icons/
-tasks.png
-#!raw-url=
-https://raw.githubusercontent.com/ran2360/loon-signin/main/
-subscriptions/tasks.scripts
+#!icon=https://raw.githubusercontent.com/ran2360/loon-signin/main/subscriptions/icons/tasks.png
+#!raw-url=https://raw.githubusercontent.com/ran2360/loon-signin/main/subscriptions/tasks.scripts
 #!tag = local
 #!system = iOS, iPadOS
 #!date = 2026-12-16 00:00:00
