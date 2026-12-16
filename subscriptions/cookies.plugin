@@ -2,7 +2,7 @@
 #!desc=本地签到订阅 · Cookie 抓取（10条）
 #!author=local
 #!homepage=
-#!icon=
+#!icon=https://raw.githubusercontent.com/ran2360/loon-signin/main/subscriptions/icons/cookies.png
 #!raw-url=https://raw.githubusercontent.com/ran2360/loon-signin/main/subscriptions/cookies.plugin
 #!category=我的插件
 #!tag = local
